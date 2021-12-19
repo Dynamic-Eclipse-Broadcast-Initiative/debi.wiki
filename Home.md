@@ -10,5 +10,6 @@ Welcome to the debi wiki!
 * [[LunarEclipse20220516]]
 * [[SolarEclipse20240408]]
 
-
 [[SystemSpec]]
+
+[[SoftwarePlatform]]
