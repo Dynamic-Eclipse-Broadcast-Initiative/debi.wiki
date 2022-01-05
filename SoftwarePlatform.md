@@ -1,0 +1,1 @@
+The SoftwarePlatform will be based on http://astroberry.io which provides a RaspberryPi distribution focused on Astronomy.
