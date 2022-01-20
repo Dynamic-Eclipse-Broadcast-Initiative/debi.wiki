@@ -1,0 +1,1 @@
+The [Solar Dynamics Observatory](https://sdo.gsfc.nasa.gov/data/) monitors the sun from space.
