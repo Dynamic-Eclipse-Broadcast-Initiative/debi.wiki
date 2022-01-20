@@ -13,3 +13,5 @@ Welcome to the debi wiki!
 [[SystemSpec]]
 
 [[SoftwarePlatform]]
+
+[[ObservationalResources]]
