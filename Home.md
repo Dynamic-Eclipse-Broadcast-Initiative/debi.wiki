@@ -8,6 +8,7 @@ Welcome to the debi wiki!
 [[ProjectMilestones]]
 * [[LunarEclipse20211119]]
 * [[LunarEclipse20220516]]
+* [[LunarEclipse20221108]]
 * [[SolarEclipse20240408]]
 
 [[SystemSpec]]
