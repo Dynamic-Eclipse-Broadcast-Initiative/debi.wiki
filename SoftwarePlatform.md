@@ -1,14 +1,6 @@
-The SoftwarePlatform will be based on http://astroberry.io which provides a free RaspberryPi distribution focused on Astronomy.  I'm not sure about the relationship between Astroberry and http://Stellarmate.com, but Stellarmate is an inexpensive similar platform from one of the developers of kstars.
+We had initially been looking at using the RaspberryPi as a compute / camera platform because of its low cost, but they have become extremely hard to come by since the pandemic.
 
-kstars offers pretty sophisticated scripting capability:
-https://www.indilib.org/support/tutorials/148-dbus-scripting-with-kstars-python.html
-
-but capture is very slow.
-
-
-XXX What about indigo ? 
-
-
+The current plan is to use Sharpcap on MicrosoftWindows and PlanetarySystemStacker.
 
 ## Data Pipeline
 
