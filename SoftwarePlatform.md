@@ -1,6 +1,6 @@
 We had initially been looking at using the RaspberryPi as a compute / camera platform because of its low cost, but they have become extremely hard to come by since the pandemic.
 
-The current plan is to use [Sharpcap](https://www.sharpcap.co.uk/) on MicrosoftWindows and [PlanetarySystemStacker](https://github.com/Rolf-Hempel/PlanetarySystemStacker).
+The current plan is to use [Sharpcap](https://www.sharpcap.co.uk/) on [[MicrosoftWindows]] and [PlanetarySystemStacker](https://github.com/Rolf-Hempel/PlanetarySystemStacker).
 
 ## Data Pipeline
 
