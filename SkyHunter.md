@@ -13,5 +13,5 @@ For the DEB Initiative we expect to control the mount through the mini-USB inter
 
 ### DEB-specific operational notes
 
-* Our telescope [[AskarFMA180]] is fairly light and so 
+* Our telescope [[AskarFMA180]] is fairly light and so the counterweight may need closer placed closer than will allow the knob to rotate freely on the DEC axis. A grub screw e.g. is a potential solutino.
 
